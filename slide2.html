@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu tổng quan</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #2b100d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Khung slide chứa ảnh nền */
+        .slide {
+            width: min(100vw, 1920px);
+            aspect-ratio: 16 / 9;
+            position: relative;
+
+            background-image: url("slide2.jpg");
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+
+            overflow: hidden;
+        }
+
+        /* Lớp chữ trong suốt đặt trên ảnh */
+        .text-layer {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+        }
+
+        /* Tiêu đề lớn */
+        .title {
+            position: absolute;
+            left: 7.45%;
+            top: 10.8%;
+
+            font-family: Georgia, serif;
+            font-size: clamp(20px, 3.33vw, 64px);
+            font-weight: bold;
+            color: #8e211e;
+
+            margin: 0;
+        }
+
+        /* Các mục nội dung */
+        .section {
+            position: absolute;
+            left: 10.7%;
+            width: 39%;
+            font-family: "Times New Roman", serif;
+        }
+
+        /* Tiêu đề từng mục */
+        .section h2 {
+            color: #8e211e;
+            font-size: clamp(14px, 1.8vw, 35px);
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        /* Nội dung mô tả */
+        .section p {
+            color: #352216;
+            font-size: clamp(12px, 1.67vw, 32px);
+            line-height: 1.55;
+            margin-top: 8px;
+            margin-bottom: 0;
+        }
+
+        /* Hình thoi trang trí trước mỗi mục */
+        .section::before {
+            content: "";
+            position: absolute;
+
+            left: -2.6vw;
+            top: 0.4em;
+
+            width: 0.7vw;
+            height: 0.7vw;
+
+            background-color: #8e211e;
+            transform: rotate(45deg);
+        }
+
+        /* Vị trí của từng mục */
+        .section1 {
+            top: 29%;
+        }
+
+        .section2 {
+            top: 54%;
+        }
+
+        .section3 {
+            top: 72.5%;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="slide">
+
+        <!-- Lớp nội dung trong suốt -->
+        <div class="text-layer">
+
+            <h1 class="title">Giới thiệu tổng quan</h1>
+
+            <div class="section section1">
+                <h2>Vị trí</h2>
+                <p>
+                    Tọa lạc tại khu vực Bửu Long, tựa lưng vào núi Bửu
+                    Long, hướng mặt ra sông Đồng Nai tạo thế “tọa sơn
+                    hướng thủy” hài hòa.
+                </p>
+            </div>
+
+            <div class="section section2">
+                <h2>Ý nghĩa đặc biệt</h2>
+                <p>
+                    Là văn miếu đầu tiên được xây dựng ở vùng đất Nam Bộ.
+                </p>
+            </div>
+
+            <div class="section section3">
+                <h2>Xếp hạng</h2>
+                <p>
+                    Di tích lịch sử – văn hóa cấp Quốc gia (được công nhận
+                    năm 2016).
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
