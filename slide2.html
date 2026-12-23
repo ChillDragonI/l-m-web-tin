@@ -19,6 +19,7 @@
             min-height: 100vh;
         }
 
+        /* Khung slide chứa ảnh nền */
         .slide {
             width: min(100vw, 1920px);
             aspect-ratio: 16 / 9;
@@ -31,6 +32,7 @@
             overflow: hidden;
         }
 
+        /* Lớp chữ trong suốt đặt trên ảnh */
         .text-layer {
             position: absolute;
             width: 100%;
@@ -38,6 +40,7 @@
             background: transparent;
         }
 
+        /* Tiêu đề lớn */
         .title {
             position: absolute;
             left: 7.45%;
@@ -51,6 +54,7 @@
             margin: 0;
         }
 
+        /* Các mục nội dung */
         .section {
             position: absolute;
             left: 10.7%;
@@ -58,6 +62,7 @@
             font-family: "Times New Roman", serif;
         }
 
+        /* Tiêu đề từng mục */
         .section h2 {
             color: #8e211e;
             font-size: clamp(14px, 1.8vw, 35px);
@@ -65,6 +70,7 @@
             line-height: 1.2;
         }
 
+        /* Nội dung mô tả */
         .section p {
             color: #352216;
             font-size: clamp(12px, 1.67vw, 32px);
@@ -73,6 +79,7 @@
             margin-bottom: 0;
         }
 
+        /* Hình thoi trang trí trước mỗi mục */
         .section::before {
             content: "";
             position: absolute;
@@ -87,6 +94,7 @@
             transform: rotate(45deg);
         }
 
+        /* Vị trí của từng mục */
         .section1 {
             top: 29%;
         }
@@ -99,6 +107,7 @@
             top: 72.5%;
         }
 
+        /* Nút chuyển sang slide tiếp theo */
         .next-btn {
             position: absolute;
             right: 4%;
@@ -133,6 +142,7 @@
 
     <div class="slide">
 
+        <!-- Lớp nội dung trong suốt -->
         <div class="text-layer">
 
             <h1 class="title">Giới thiệu tổng quan</h1>
@@ -161,6 +171,7 @@
                 </p>
             </div>
 
+            <!-- Nút chuyển trang -->
             <a href="slide3.html" class="next-btn">Tiếp theo &rarr;</a>
 
         </div>
