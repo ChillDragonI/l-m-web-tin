@@ -19,7 +19,6 @@
     overflow: hidden;
   }
 
-  /* Khung chứa ảnh nền, giữ nguyên tỉ lệ 16:9 của slide */
   .slide-container {
     position: relative;
     width: 100vw;
@@ -32,7 +31,6 @@
     font-family: "Times New Roman", Times, serif;
   }
 
-  /* Bảng tàng hình đè lên trên ảnh */
   .invisible-table {
     position: absolute;
     top: 0;
@@ -49,7 +47,6 @@
     padding: 0;
   }
 
-  /* Định dạng tiêu đề "Vấn đề bảo tồn" */
   .tieu-de {
     color: #5c1916;
     font-size: 2.8125vw;
@@ -59,7 +56,6 @@
     margin-bottom: 3.28125vw;
   }
 
-  /* Định dạng đoạn văn nội dung */
   .noi-dung {
     color: #3a1810;
     font-size: 1.640625vw;
@@ -72,7 +68,6 @@
     margin-top: 3.75vw;
   }
 
-  /* Nút chuyển sang slide tiếp theo */
   .next-btn {
     position: absolute;
     right: 2.5%;
@@ -106,17 +101,13 @@
 
 <div class="slide-container">
   <table class="invisible-table">
-    <!-- Hàng 1: Phần đèn lồng phía trên (chiếm 36% chiều cao ảnh) -->
     <tr style="height: 36%;">
       <td colspan="5"></td>
     </tr>
 
-    <!-- Hàng 2: Phần chứa 2 khung chữ (chiếm 59% chiều cao ảnh) -->
     <tr style="height: 59%;">
-      <!-- Lề trái ngoài cùng -->
       <td style="width: 2.6%;"></td>
 
-      <!-- Ô KHUNG BÊN TRÁI -->
       <td style="width: 42.9%;">
         <div class="tieu-de">Vấn đề bảo tồn</div>
         <div class="noi-dung">
@@ -127,10 +118,8 @@
         </div>
       </td>
 
-      <!-- Khoảng trống ở giữa 2 khung -->
       <td style="width: 9%;"></td>
 
-      <!-- Ô KHUNG BÊN PHẢI -->
       <td style="width: 42.9%;">
         <div class="tieu-de">Vấn đề bảo tồn</div>
         <div class="noi-dung">
@@ -141,11 +130,9 @@
         </div>
       </td>
 
-      <!-- Lề phải ngoài cùng -->
       <td style="width: 2.6%;"></td>
     </tr>
 
-    <!-- Hàng 3: Lề dưới cùng (chiếm 5% chiều cao ảnh) -->
     <tr style="height: 5%;">
       <td colspan="5"></td>
     </tr>
