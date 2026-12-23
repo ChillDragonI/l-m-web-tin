@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -7,7 +6,7 @@
     <title>Giới thiệu tổng quan</title>
 
     <style>
-        * {
+        *, *::before, *::after {
             box-sizing: border-box;
         }
 
@@ -18,44 +17,36 @@
             justify-content: center;
             align-items: center;
             min-height: 100vh;
+            overflow: hidden;
         }
 
-        /* Khung slide chứa ảnh nền */
         .slide {
             width: min(100vw, 1920px);
             aspect-ratio: 16 / 9;
             position: relative;
-
             background-image: url("slide2.jpg");
             background-size: 100% 100%;
             background-repeat: no-repeat;
-
             overflow: hidden;
         }
 
-        /* Lớp chữ trong suốt đặt trên ảnh */
         .text-layer {
             position: absolute;
-            width: 100%;
-            height: 100%;
+            inset: 0;
             background: transparent;
         }
 
-        /* Tiêu đề lớn */
         .title {
             position: absolute;
             left: 7.45%;
             top: 10.8%;
-
             font-family: Georgia, serif;
             font-size: clamp(20px, 3.33vw, 64px);
             font-weight: bold;
             color: #8e211e;
-
             margin: 0;
         }
 
-        /* Các mục nội dung */
         .section {
             position: absolute;
             left: 10.7%;
@@ -63,7 +54,6 @@
             font-family: "Times New Roman", serif;
         }
 
-        /* Tiêu đề từng mục */
         .section h2 {
             color: #8e211e;
             font-size: clamp(14px, 1.8vw, 35px);
@@ -71,7 +61,6 @@
             line-height: 1.2;
         }
 
-        /* Nội dung mô tả */
         .section p {
             color: #352216;
             font-size: clamp(12px, 1.67vw, 32px);
@@ -80,22 +69,17 @@
             margin-bottom: 0;
         }
 
-        /* Hình thoi trang trí trước mỗi mục */
         .section::before {
             content: "";
             position: absolute;
-
             left: -2.6vw;
             top: 0.4em;
-
             width: 0.7vw;
             height: 0.7vw;
-
             background-color: #8e211e;
             transform: rotate(45deg);
         }
 
-        /* Vị trí của từng mục */
         .section1 {
             top: 29%;
         }
@@ -108,16 +92,42 @@
             top: 72.5%;
         }
 
+        .nav-btn {
+            position: absolute;
+            bottom: 4%;
+            padding: 0.5em 1.2em;
+            font-family: "Times New Roman", serif;
+            font-size: clamp(13px, 1.25vw, 24px);
+            font-weight: bold;
+            color: #f8eedb;
+            background-color: #8e211e;
+            text-decoration: none;
+            white-space: nowrap;
+            border: 2px solid #e4c17a;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+            transition: background-color 0.2s ease, transform 0.2s ease;
+            z-index: 20;
+        }
+
+        .nav-btn:hover {
+            background-color: #352216;
+            transform: translateY(-2px);
+        }
+
+        .prev-btn {
+            left: 2.5%;
+        }
+
+        .next-btn {
+            right: 2.5%;
+        }
     </style>
 </head>
 
 <body>
-
     <div class="slide">
-
-        <!-- Lớp nội dung trong suốt -->
         <div class="text-layer">
-
             <h1 class="title">Giới thiệu tổng quan</h1>
 
             <div class="section section1">
@@ -144,8 +154,9 @@
                 </p>
             </div>
 
+            <a href="slide1.html" class="nav-btn prev-btn">&larr; Slide 1</a>
+            <a href="slide3.html" class="nav-btn next-btn">Slide 3 &rarr;</a>
         </div>
     </div>
-
 </body>
 </html>
